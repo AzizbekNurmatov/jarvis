@@ -2,9 +2,7 @@
 
 A webcam desktop app for **head pose**, **blink / wink detection**, **hand gesture recognition**, **head-anchored widgets**, **image-plane target selection**, an **Interaction Lab**, and optional **Windows desktop control**. Built with MediaPipe, OpenCV, and a Tkinter HUD.
 
-## changes
-
-
+## just some more commits
 
 ## Features
 
